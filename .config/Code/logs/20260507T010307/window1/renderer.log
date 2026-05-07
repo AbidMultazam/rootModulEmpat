@@ -1,0 +1,7 @@
+2026-05-07 01:03:09.881 [info] Started local extension host with pid 8736.
+2026-05-07 01:03:12.021 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-05-07 01:03:13.917 [info] [perf] Render performance baseline is 111ms
+2026-05-07 01:03:30.924 [info] Started local extension host with pid 8812.
+2026-05-07 01:03:32.795 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-05-07 01:03:33.951 [info] [perf] Render performance baseline is 28ms
+2026-05-07 01:04:19.540 [warning] [File Watcher] Watcher shutdown because watched path got deleted (path: /home/rootModulEmpat/test)

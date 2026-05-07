@@ -1,0 +1,9 @@
+[user]
+	email = abid@101032400234.com
+	name = abid
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
